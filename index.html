@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Progresso Utilidades Domésticas | Catálogo Online</title>
+<meta name="description" content="Catálogo online da Progresso Utilidades Domésticas. Panelas, cama, banho, decoração e muito mais com frete grátis para Belo Horizonte e região.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#produtos">Ir para os produtos</a>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <button id="menuToggle" class="icon-btn menu-toggle" aria-label="Abrir categorias" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <a href="#" class="brand">
+      <span class="brand__icon">🏠</span>
+      <span class="brand__text">
+        <strong>Progresso</strong>
+        <small>Utilidades Domésticas</small>
+      </span>
+    </a>
+
+    <div class="topbar__search">
+      <svg viewBox="0 0 24 24" class="search-icon"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" placeholder="Buscar produto, categoria ou marca..." autocomplete="off">
+    </div>
+
+    <button id="cartToggle" class="icon-btn cart-topbtn" aria-label="Abrir carrinho">
+      <svg viewBox="0 0 24 24"><path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L20 8H6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/></svg>
+      <span id="cartBadge" class="cart-badge" hidden>0</span>
+    </button>
+
+    <a class="icon-btn whatsapp-topbtn" href="https://wa.me/5531991199050?text=Ol%C3%A1!%20Vim%20do%20site%20e%20queria%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16.001 3C9.373 3 4 8.373 4 15c0 2.34.653 4.53 1.789 6.397L4 29l7.805-1.75A11.94 11.94 0 0 0 16.001 27C22.629 27 28 21.627 28 15S22.629 3 16.001 3zm6.995 16.86c-.303.85-1.5 1.56-2.46 1.766-.655.14-1.51.25-4.39-.94-3.68-1.52-6.05-5.26-6.24-5.5-.18-.25-1.49-1.98-1.49-3.78 0-1.79.94-2.67 1.27-3.03.33-.36.72-.45.96-.45.24 0 .48.002.69.013.22.01.52-.083.81.62.303.72 1.03 2.49 1.12 2.67.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.75.21.37.94 1.55 2.02 2.51 1.39 1.24 2.56 1.63 2.93 1.81.37.18.59.15.81-.09.22-.24.94-1.1 1.19-1.48.25-.37.5-.31.84-.19.34.12 2.16 1.02 2.53 1.2.37.18.61.27.7.42.09.15.09.85-.21 1.7z"/></svg>
+    </a>
+  </div>
+</header>
+
+<div class="promo-strip">
+  🚚 Frete grátis — o cliente paga apenas o valor dos produtos &nbsp;•&nbsp; 📍 Rua José de Alencar Rojedo, 315, Minaslândia, BH-MG &nbsp;•&nbsp; 💬 (31) 99119-9050
+</div>
+
+<div class="layout">
+
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar__header">
+      <h2>Categorias</h2>
+      <button id="sidebarClose" class="icon-btn" aria-label="Fechar categorias">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <nav id="categoryList" class="category-list" aria-label="Filtrar por categoria"></nav>
+  </aside>
+
+  <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+  <main class="content">
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Tudo para a sua casa, em um só lugar</h1>
+        <p>Panelas, cama, banho, decoração e muito mais. Peça pelo site e finalize direto no WhatsApp — sem taxa de entrega.</p>
+      </div>
+      <a class="hero__cta" href="https://wa.me/5531991199050?text=Ol%C3%A1!%20Vim%20do%20site%20e%20queria%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer pedido no WhatsApp</a>
+    </section>
+
+    <div id="produtos" class="toolbar">
+      <div class="toolbar__info">
+        <span id="resultsCount">Carregando produtos...</span>
+        <span id="activeCategoryChip" class="active-chip" hidden></span>
+      </div>
+      <label class="sort-control">
+        Ordenar por
+        <select id="sortSelect">
+          <option value="relevance">Mais relevantes</option>
+          <option value="price-asc">Menor preço</option>
+          <option value="price-desc">Maior preço</option>
+          <option value="name-asc">Nome (A-Z)</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="productGrid" class="product-grid" aria-live="polite"></div>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <p>Nenhum produto encontrado. Tente outra busca ou categoria.</p>
+      <button id="clearFiltersBtn" class="btn-outline">Limpar filtros</button>
+    </div>
+
+    <div id="pagination" class="pagination"></div>
+  </main>
+</div>
+
+<!-- Modal do Produto -->
+<div id="productModal" class="modal" hidden>
+  <div class="modal__backdrop" id="modalBackdrop"></div>
+  <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button id="modalClose" class="icon-btn modal__close" aria-label="Fechar">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal__img">
+      <img id="modalImg" src="" alt="">
+    </div>
+    <div class="modal__info">
+      <span id="modalCategory" class="tag"></span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalBrand" class="modal__brand"></p>
+      <div id="modalFeatures" class="chip-row"></div>
+      <p class="modal__price"><span id="modalPrice"></span></p>
+      <p class="modal__code">Código: <span id="modalCode"></span></p>
+
+      <div class="qty-stepper">
+        <button id="modalQtyMinus" type="button" aria-label="Diminuir quantidade">−</button>
+        <input id="modalQty" type="number" min="1" value="1" inputmode="numeric">
+        <button id="modalQtyPlus" type="button" aria-label="Aumentar quantidade">+</button>
+      </div>
+
+      <button id="modalAddToCart" class="btn-primary" type="button">Adicionar ao carrinho</button>
+      <a id="modalWhatsApp" class="btn-link" href="#" target="_blank" rel="noopener">ou comprar só este agora no WhatsApp</a>
+      <p class="modal__note">🚚 Frete grátis, sem taxas adicionais — você paga só o produto.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Carrinho -->
+<div id="cartDrawer" class="drawer" hidden>
+  <div class="drawer__backdrop" id="cartBackdrop"></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+
+    <div id="cartView" class="drawer__view">
+      <div class="drawer__header">
+        <h2 id="cartTitle">Seu carrinho</h2>
+        <button id="cartClose" class="icon-btn" aria-label="Fechar carrinho">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div id="cartEmpty" class="cart-empty" hidden>
+        <p>Seu carrinho está vazio.</p>
+        <button id="cartEmptyBtn" class="btn-outline">Ver produtos</button>
+      </div>
+
+      <div id="cartFooter" class="drawer__footer" hidden>
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cartTotal">R$ 0,00</strong>
+        </div>
+        <button id="cartCheckoutBtn" class="btn-primary" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+
+    <div id="checkoutView" class="drawer__view" hidden>
+      <div class="drawer__header">
+        <button id="checkoutBack" class="icon-btn" aria-label="Voltar ao carrinho">
+          <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <h2>Finalizar pedido</h2>
+        <button id="checkoutClose" class="icon-btn" aria-label="Fechar">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form">
+        <label class="field">
+          <span>Nome <em>*</em></span>
+          <input id="checkoutName" type="text" required placeholder="Seu nome completo">
+        </label>
+
+        <label class="field">
+          <span>Email <em>*</em></span>
+          <input id="checkoutEmail" type="email" required placeholder="seuemail@exemplo.com">
+        </label>
+
+        <label class="field">
+          <span>Número do WhatsApp</span>
+          <input id="checkoutPhone" type="tel" placeholder="(31) 90000-0000">
+        </label>
+
+        <fieldset class="field delivery-field">
+          <legend>Entrega</legend>
+          <label class="radio-row">
+            <input type="radio" name="delivery" value="retirada" checked>
+            <span>Retirada no local — <strong>grátis</strong></span>
+          </label>
+          <label class="radio-row">
+            <input type="radio" name="delivery" value="entrega">
+            <span>Entrega — <strong>frete grátis</strong></span>
+          </label>
+        </fieldset>
+
+        <div class="cart-total-row">
+          <span>Total do pedido</span>
+          <strong id="checkoutTotal">R$ 0,00</strong>
+        </div>
+
+        <button type="submit" class="btn-primary">Enviar pedido pelo WhatsApp</button>
+        <p class="modal__note">Você será direcionado ao WhatsApp da loja com o pedido já preenchido para confirmar.</p>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<button id="backToTop" class="back-to-top" aria-label="Voltar ao topo" hidden>
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+</button>
+
+<a class="whatsapp-fab" href="https://wa.me/5531991199050?text=Ol%C3%A1!%20Vim%20do%20site%20e%20queria%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16.001 3C9.373 3 4 8.373 4 15c0 2.34.653 4.53 1.789 6.397L4 29l7.805-1.75A11.94 11.94 0 0 0 16.001 27C22.629 27 28 21.627 28 15S22.629 3 16.001 3zm6.995 16.86c-.303.85-1.5 1.56-2.46 1.766-.655.14-1.51.25-4.39-.94-3.68-1.52-6.05-5.26-6.24-5.5-.18-.25-1.49-1.98-1.49-3.78 0-1.79.94-2.67 1.27-3.03.33-.36.72-.45.96-.45.24 0 .48.002.69.013.22.01.52-.083.81.62.303.72 1.03 2.49 1.12 2.67.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.75.21.37.94 1.55 2.02 2.51 1.39 1.24 2.56 1.63 2.93 1.81.37.18.59.15.81-.09.22-.24.94-1.1 1.19-1.48.25-.37.5-.31.84-.19.34.12 2.16 1.02 2.53 1.2.37.18.61.27.7.42.09.15.09.85-.21 1.7z"/></svg>
+</a>
+
+<footer class="site-footer">
+  <div class="site-footer__grid">
+    <div>
+      <span class="footer__logo">🏠 Progresso</span>
+      <p>Progresso Utilidades Domésticas — tudo para sua casa com o melhor preço da região.</p>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <p>📞 (31) 99119-9050</p>
+      <p>📍 Rua José de Alencar Rojedo, 315<br>Minaslândia, Belo Horizonte - MG<br>31812-200</p>
+    </div>
+    <div>
+      <h3>Compras</h3>
+      <p>🚚 Frete grátis, sem taxas adicionais</p>
+      <p>💬 Pedidos e atendimento pelo WhatsApp</p>
+    </div>
+  </div>
+  <p class="site-footer__bottom">© <span id="year"></span> Progresso Utilidades Domésticas. Catálogo com mais de 700 produtos.</p>
+</footer>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

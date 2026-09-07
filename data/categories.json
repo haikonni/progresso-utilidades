@@ -1,0 +1,142 @@
+[
+ {
+  "key": "COZINHA",
+  "label": "Cozinha",
+  "count": 222
+ },
+ {
+  "key": "CAMA",
+  "label": "Cama",
+  "count": 77
+ },
+ {
+  "key": "UTILIDADES DIVERSAS",
+  "label": "Utilidades Diversas",
+  "count": 69
+ },
+ {
+  "key": "PLÁSTICO",
+  "label": "Plástico",
+  "count": 49
+ },
+ {
+  "key": "BANHO / BANHEIRO",
+  "label": "Banho / Banheiro",
+  "count": 41
+ },
+ {
+  "key": "LINHA INFANTIL",
+  "label": "Linha Infantil",
+  "count": 37
+ },
+ {
+  "key": "ALUMÍNIO BATIDO",
+  "label": "Alumínio Batido",
+  "count": 23
+ },
+ {
+  "key": "REVESTIMENTO CERÂMICO",
+  "label": "Panelas c/ Revestimento Cerâmico",
+  "count": 22
+ },
+ {
+  "key": "CORTINAS",
+  "label": "Cortinas",
+  "count": 21
+ },
+ {
+  "key": "PANELAS DE PRESSÃO",
+  "label": "Panelas de Pressão",
+  "count": 21
+ },
+ {
+  "key": "ANTEADERENTE",
+  "label": "Antiaderente",
+  "count": 20
+ },
+ {
+  "key": "JOGO DE PANELAS ALUMÍNIO",
+  "label": "Jogo de Panelas de Alumínio",
+  "count": 19
+ },
+ {
+  "key": "CAÇAROLA/ CALDEIRÃO ALUMÍNIO",
+  "label": "Caçarola / Caldeirão de Alumínio",
+  "count": 19
+ },
+ {
+  "key": "TAPETES SALA",
+  "label": "Tapetes de Sala",
+  "count": 16
+ },
+ {
+  "key": "TAPETES P/ PORTA",
+  "label": "Tapetes de Porta",
+  "count": 13
+ },
+ {
+  "key": "MÓVEIS",
+  "label": "MÓVEIS",
+  "count": 12
+ },
+ {
+  "key": "MESA",
+  "label": "Mesa",
+  "count": 11
+ },
+ {
+  "key": "DECORAÇÃO",
+  "label": "Decoração",
+  "count": 9
+ },
+ {
+  "key": "ESPELHOS",
+  "label": "Espelhos",
+  "count": 8
+ },
+ {
+  "key": "BALDE/CESTO/BACIA",
+  "label": "Balde / Cesto / Bacia",
+  "count": 8
+ },
+ {
+  "key": "TRAVESSEIROS",
+  "label": "Travesseiros",
+  "count": 7
+ },
+ {
+  "key": "ESMALTADOS",
+  "label": "Esmaltados",
+  "count": 7
+ },
+ {
+  "key": "SOFÁ",
+  "label": "Sofá",
+  "count": 6
+ },
+ {
+  "key": "(sem categoria)",
+  "label": "Outros",
+  "count": 5
+ },
+ {
+  "key": "SALA",
+  "label": "Sala",
+  "count": 5
+ },
+ {
+  "key": "ALIMENTÍCIO",
+  "label": "Alimentício",
+  "count": 5
+ },
+ {
+  "key": "MANGUEIRAS",
+  "label": "Mangueiras",
+  "count": 4
+ },
+ {
+  "key": "PASSADEIRAS",
+  "label": "Passadeiras",
+  "count": 4
+ }
+]
